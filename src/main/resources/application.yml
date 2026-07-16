@@ -1,6 +1,11 @@
 spring:
   application:
     name: spring-grpc-client
+  grpc:
+    client:
+      channel:
+        simple:
+          target: "static:0.0.0.0:9090"
 
 server:
   port: 8081
